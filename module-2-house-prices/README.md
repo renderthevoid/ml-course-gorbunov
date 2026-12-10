@@ -46,4 +46,4 @@
 python -m pip install -r requirements.txt
 ```
 
-Откройте `notebook.ipynb` в JupyterLab и выполните ячейки по порядку. Раздел 11 по умолчанию использует локальные модели. GitHub Raw можно проверить после публикации папки модуля.
+Откройте `notebook.ipynb` в JupyterLab и выполните ячейки по порядку. В разделе 11 модель загружается с GitHub Raw.
