@@ -1,0 +1,55 @@
+{
+  "baseline_metrics": {
+    "Random Forest": {
+      "Accuracy": 0.772888573456352,
+      "Precision": 0.5584415584415584,
+      "Recall": 0.6898395721925134,
+      "F1": 0.6172248803827751,
+      "ROC-AUC": 0.8401741197137618
+    },
+    "XGBoost": {
+      "Accuracy": 0.7579843860894251,
+      "Precision": 0.5311909262759924,
+      "Recall": 0.7513368983957219,
+      "F1": 0.6223698781838317,
+      "ROC-AUC": 0.8355369552300499
+    },
+    "LightGBM": {
+      "Accuracy": 0.7572746628814763,
+      "Precision": 0.5304182509505704,
+      "Recall": 0.7459893048128342,
+      "F1": 0.62,
+      "ROC-AUC": 0.8374357384587563
+    },
+    "CatBoost": {
+      "Accuracy": 0.752306600425834,
+      "Precision": 0.5230202578268877,
+      "Recall": 0.7593582887700535,
+      "F1": 0.6194111232279171,
+      "ROC-AUC": 0.8393823141904982
+    }
+  },
+  "tuned_metrics": {
+    "Accuracy": 0.7444996451383961,
+    "Precision": 0.5120274914089347,
+    "Recall": 0.7967914438502673,
+    "F1": 0.6234309623430963,
+    "ROC-AUC": 0.8467139424939937
+  },
+  "tuned_model": "LightGBM (Optuna)",
+  "best_cv_roc_auc": 0.8485480896146568,
+  "best_params": {
+    "n_estimators": 240,
+    "num_leaves": 8,
+    "learning_rate": 0.022369038898317723,
+    "min_child_samples": 80
+  },
+  "trials": 30,
+  "fit_seconds": {
+    "Random Forest": 0.6763795000006212,
+    "XGBoost": 0.36226329999772133,
+    "LightGBM": 0.11850609999964945,
+    "CatBoost": 0.7551296999954502,
+    "LightGBM (Optuna)": 0.09314140000060434
+  }
+}
